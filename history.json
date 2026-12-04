@@ -9031,7 +9031,7 @@
   "themes": {
    "Semiconductors": {
     "breadth": 87.5,
-    "ret_1d": 3.67
+    "ret_1d": 3.72
    },
    "Semi Equip & Memory": {
     "breadth": 71.4,
@@ -9083,7 +9083,7 @@
    },
    "Materials": {
     "breadth": 80.0,
-    "ret_1d": 1.15
+    "ret_1d": 1.2
    },
    "Copper": {
     "breadth": 50.0,
