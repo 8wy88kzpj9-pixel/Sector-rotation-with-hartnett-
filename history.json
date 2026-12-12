@@ -1,158 +1,5 @@
 [
  {
-  "date": "2026-09-09",
-  "themes": {
-   "Semiconductors": {
-    "breadth": 75.0,
-    "ret_1d": 1.62
-   },
-   "Semi Equip & Memory": {
-    "breadth": 57.1,
-    "ret_1d": 0.04
-   },
-   "Software": {
-    "breadth": 22.2,
-    "ret_1d": -0.75
-   },
-   "Mag 7": {
-    "breadth": 57.1,
-    "ret_1d": -0.35
-   },
-   "Cybersecurity": {
-    "breadth": 20.0,
-    "ret_1d": 0.36
-   },
-   "Genomics": {
-    "breadth": 0.0,
-    "ret_1d": -3.95
-   },
-   "Biotech Large": {
-    "breadth": 20.0,
-    "ret_1d": -0.74
-   },
-   "Pharma & Managed Care": {
-    "breadth": 16.7,
-    "ret_1d": -0.39
-   },
-   "Defense": {
-    "breadth": 0.0,
-    "ret_1d": -1.28
-   },
-   "Energy": {
-    "breadth": 100.0,
-    "ret_1d": 1.24
-   },
-   "Banks & Brokers": {
-    "breadth": 60.0,
-    "ret_1d": 0.19
-   },
-   "Staples": {
-    "breadth": 0.0,
-    "ret_1d": -1.02
-   },
-   "Utilities & Power": {
-    "breadth": 40.0,
-    "ret_1d": -1.0
-   },
-   "Materials": {
-    "breadth": 40.0,
-    "ret_1d": -0.36
-   },
-   "Copper": {
-    "breadth": 100.0,
-    "ret_1d": -0.68
-   },
-   "AI Infra & Data Center": {
-    "breadth": 33.3,
-    "ret_1d": -2.27
-   },
-   "Quantum": {
-    "breadth": 0.0,
-    "ret_1d": -4.04
-   },
-   "Nuclear & Uranium": {
-    "breadth": 80.0,
-    "ret_1d": -2.03
-   },
-   "Gold Miners": {
-    "breadth": 100.0,
-    "ret_1d": 1.71
-   },
-   "Solar": {
-    "breadth": 0.0,
-    "ret_1d": -4.42
-   },
-   "Crypto-linked": {
-    "breadth": 100.0,
-    "ret_1d": -1.25
-   },
-   "Space & Drones": {
-    "breadth": 0.0,
-    "ret_1d": -4.6
-   },
-   "China Tech ADR": {
-    "breadth": 0.0,
-    "ret_1d": -1.9
-   },
-   "Homebuilders": {
-    "breadth": 0.0,
-    "ret_1d": -0.13
-   },
-   "Travel & Airlines": {
-    "breadth": 0.0,
-    "ret_1d": -1.32
-   },
-   "Fintech & Payments": {
-    "breadth": 0.0,
-    "ret_1d": -1.08
-   },
-   "Health Care (XLV)": {
-    "breadth": 0.0,
-    "ret_1d": -0.33
-   },
-   "Financials (XLF)": {
-    "breadth": 0.0,
-    "ret_1d": -0.42
-   },
-   "Industrials (XLI)": {
-    "breadth": 0.0,
-    "ret_1d": -1.51
-   },
-   "Utilities (XLU)": {
-    "breadth": 0.0,
-    "ret_1d": -1.17
-   },
-   "Staples (XLP)": {
-    "breadth": 0.0,
-    "ret_1d": -1.15
-   },
-   "Real Estate (XLRE)": {
-    "breadth": 0.0,
-    "ret_1d": -1.12
-   },
-   "Materials (XLB)": {
-    "breadth": 0.0,
-    "ret_1d": -1.06
-   },
-   "Cons Discret (XLY)": {
-    "breadth": 0.0,
-    "ret_1d": -1.34
-   },
-   "Comm Svcs (XLC)": {
-    "breadth": 0.0,
-    "ret_1d": -0.62
-   },
-   "Energy (XLE)": {
-    "breadth": 100.0,
-    "ret_1d": 0.83
-   },
-   "Tech (XLK)": {
-    "breadth": 100.0,
-    "ret_1d": 0.0
-   }
-  }
- },
- {
   "date": "2026-09-10",
   "themes": {
    "Semiconductors": {
@@ -9176,6 +9023,159 @@
    "Tech (XLK)": {
     "breadth": 0.0,
     "ret_1d": -4.15
+   }
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "themes": {
+   "Semiconductors": {
+    "breadth": 25.0,
+    "ret_1d": 3.04
+   },
+   "Semi Equip & Memory": {
+    "breadth": 28.6,
+    "ret_1d": 3.95
+   },
+   "Software": {
+    "breadth": 22.2,
+    "ret_1d": -0.82
+   },
+   "Mag 7": {
+    "breadth": 16.7,
+    "ret_1d": 0.51
+   },
+   "Cybersecurity": {
+    "breadth": 60.0,
+    "ret_1d": -0.28
+   },
+   "Genomics": {
+    "breadth": 12.5,
+    "ret_1d": -0.94
+   },
+   "Biotech Large": {
+    "breadth": 60.0,
+    "ret_1d": -0.23
+   },
+   "Pharma & Managed Care": {
+    "breadth": 16.7,
+    "ret_1d": -0.29
+   },
+   "Defense": {
+    "breadth": 100.0,
+    "ret_1d": -0.54
+   },
+   "Energy": {
+    "breadth": 0.0,
+    "ret_1d": -5.3
+   },
+   "Banks & Brokers": {
+    "breadth": 0.0,
+    "ret_1d": -0.29
+   },
+   "Staples": {
+    "breadth": 20.0,
+    "ret_1d": -0.7
+   },
+   "Utilities & Power": {
+    "breadth": 0.0,
+    "ret_1d": -2.6
+   },
+   "Materials": {
+    "breadth": 0.0,
+    "ret_1d": -0.29
+   },
+   "Copper": {
+    "breadth": 0.0,
+    "ret_1d": 0.49
+   },
+   "AI Infra & Data Center": {
+    "breadth": 16.7,
+    "ret_1d": -1.19
+   },
+   "Quantum": {
+    "breadth": 100.0,
+    "ret_1d": -4.32
+   },
+   "Nuclear & Uranium": {
+    "breadth": 20.0,
+    "ret_1d": -0.46
+   },
+   "Gold Miners": {
+    "breadth": 100.0,
+    "ret_1d": 1.03
+   },
+   "Solar": {
+    "breadth": 0.0,
+    "ret_1d": 2.09
+   },
+   "Crypto-linked": {
+    "breadth": 0.0,
+    "ret_1d": -6.19
+   },
+   "Space & Drones": {
+    "breadth": 60.0,
+    "ret_1d": -2.83
+   },
+   "China Tech ADR": {
+    "breadth": 80.0,
+    "ret_1d": 3.63
+   },
+   "Homebuilders": {
+    "breadth": 0.0,
+    "ret_1d": -0.11
+   },
+   "Travel & Airlines": {
+    "breadth": 83.3,
+    "ret_1d": 3.73
+   },
+   "Fintech & Payments": {
+    "breadth": 40.0,
+    "ret_1d": -0.0
+   },
+   "Health Care (XLV)": {
+    "breadth": 0.0,
+    "ret_1d": -0.1
+   },
+   "Financials (XLF)": {
+    "breadth": 0.0,
+    "ret_1d": -0.66
+   },
+   "Industrials (XLI)": {
+    "breadth": 0.0,
+    "ret_1d": 0.66
+   },
+   "Utilities (XLU)": {
+    "breadth": 0.0,
+    "ret_1d": -2.5
+   },
+   "Staples (XLP)": {
+    "breadth": 0.0,
+    "ret_1d": -0.7
+   },
+   "Real Estate (XLRE)": {
+    "breadth": 0.0,
+    "ret_1d": 0.46
+   },
+   "Materials (XLB)": {
+    "breadth": 0.0,
+    "ret_1d": 0.22
+   },
+   "Cons Discret (XLY)": {
+    "breadth": 0.0,
+    "ret_1d": 0.8
+   },
+   "Comm Svcs (XLC)": {
+    "breadth": 100.0,
+    "ret_1d": 1.32
+   },
+   "Energy (XLE)": {
+    "breadth": 0.0,
+    "ret_1d": -4.81
+   },
+   "Tech (XLK)": {
+    "breadth": 0.0,
+    "ret_1d": 1.21
    }
   }
  }
