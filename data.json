@@ -1,13 +1,13 @@
 {
  "SEED_VERSION": "1.0.0",
- "DATA_VERSION": "2026-12-11",
- "generated_at_utc": "2026-12-12T11:55:49+00:00",
+ "DATA_VERSION": "2026-12-15",
+ "generated_at_utc": "2026-12-15T16:09:03+00:00",
  "benchmark": "SPY",
  "benchmark_returns": {
-  "1D": 0.25,
-  "1W": -3.13,
-  "1M": -7.18,
-  "3M": -7.08
+  "1D": -0.29,
+  "1W": -3.99,
+  "1M": -7.81,
+  "3M": -7.54
  },
  "rrg_params": {
   "resample": "W-FRI",
@@ -44,14 +44,14 @@
     "MRVL"
    ],
    "insufficient_data": false,
-   "ret_1d": 3.04,
-   "ret_1w": -4.07,
-   "ret_1m": -15.27,
-   "ret_3m": -24.8,
-   "rel_1m_spy": -8.09,
+   "ret_1d": 1.11,
+   "ret_1w": -1.33,
+   "ret_1m": -13.71,
+   "ret_3m": -27.72,
+   "rel_1m_spy": -5.9,
    "breadth": 25.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.76,
+   "dollar_vol_ratio": 0.7,
    "quadrant": "Improving"
   },
   {
@@ -77,14 +77,14 @@
     "ASML"
    ],
    "insufficient_data": false,
-   "ret_1d": 3.95,
-   "ret_1w": -1.93,
-   "ret_1m": -10.28,
-   "ret_3m": -25.86,
-   "rel_1m_spy": -3.1,
-   "breadth": 28.6,
-   "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.98,
+   "ret_1d": 2.83,
+   "ret_1w": 5.51,
+   "ret_1m": -4.29,
+   "ret_3m": -23.39,
+   "rel_1m_spy": 3.52,
+   "breadth": 42.9,
+   "breadth_3d_ago": 14.3,
+   "dollar_vol_ratio": 1.0,
    "quadrant": "Improving"
   },
   {
@@ -117,14 +117,14 @@
     "CDNS"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.82,
-   "ret_1w": -1.57,
-   "ret_1m": -13.69,
-   "ret_3m": -16.78,
-   "rel_1m_spy": -6.51,
-   "breadth": 22.2,
-   "breadth_3d_ago": 11.1,
-   "dollar_vol_ratio": 0.97,
+   "ret_1d": 0.14,
+   "ret_1w": -4.15,
+   "ret_1m": -12.57,
+   "ret_3m": -14.22,
+   "rel_1m_spy": -4.76,
+   "breadth": 44.4,
+   "breadth_3d_ago": 22.2,
+   "dollar_vol_ratio": 0.92,
    "quadrant": "Improving"
   },
   {
@@ -146,20 +146,21 @@
     "AAPL",
     "MSFT",
     "NVDA",
+    "AMZN",
     "GOOGL",
     "META",
     "TSLA"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.51,
-   "ret_1w": -4.51,
-   "ret_1m": -9.38,
-   "ret_3m": -13.2,
-   "rel_1m_spy": -2.2,
-   "breadth": 16.7,
-   "breadth_3d_ago": 33.3,
-   "dollar_vol_ratio": 0.86,
-   "quadrant": "Lagging"
+   "ret_1d": 0.23,
+   "ret_1w": -4.28,
+   "ret_1m": -9.25,
+   "ret_3m": -11.43,
+   "rel_1m_spy": -1.44,
+   "breadth": 14.3,
+   "breadth_3d_ago": 14.3,
+   "dollar_vol_ratio": 0.75,
+   "quadrant": "Improving"
   },
   {
    "name": "Cybersecurity",
@@ -184,14 +185,14 @@
     "OKTA"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.28,
-   "ret_1w": -9.6,
-   "ret_1m": 18.81,
-   "ret_3m": 7.77,
-   "rel_1m_spy": 25.99,
+   "ret_1d": 2.13,
+   "ret_1w": -8.51,
+   "ret_1m": 20.81,
+   "ret_3m": 7.07,
+   "rel_1m_spy": 28.62,
    "breadth": 60.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 0.96,
+   "breadth_3d_ago": 80.0,
+   "dollar_vol_ratio": 0.66,
    "quadrant": "Weakening"
   },
   {
@@ -222,15 +223,15 @@
     "PACB"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.94,
-   "ret_1w": -8.81,
-   "ret_1m": -15.32,
-   "ret_3m": -15.17,
-   "rel_1m_spy": -8.14,
-   "breadth": 12.5,
-   "breadth_3d_ago": 62.5,
-   "dollar_vol_ratio": 0.93,
-   "quadrant": "Lagging"
+   "ret_1d": 2.65,
+   "ret_1w": -8.63,
+   "ret_1m": -7.21,
+   "ret_3m": -17.08,
+   "rel_1m_spy": 0.6,
+   "breadth": 25.0,
+   "breadth_3d_ago": 25.0,
+   "dollar_vol_ratio": 0.96,
+   "quadrant": "Improving"
   },
   {
    "name": "Biotech Large",
@@ -254,14 +255,14 @@
     "BIIB"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.23,
-   "ret_1w": -1.65,
-   "ret_1m": 5.49,
-   "ret_3m": 22.91,
-   "rel_1m_spy": 12.67,
+   "ret_1d": -1.2,
+   "ret_1w": -3.47,
+   "ret_1m": 4.05,
+   "ret_3m": 21.43,
+   "rel_1m_spy": 11.86,
    "breadth": 60.0,
-   "breadth_3d_ago": 80.0,
-   "dollar_vol_ratio": 0.91,
+   "breadth_3d_ago": 60.0,
+   "dollar_vol_ratio": 0.73,
    "quadrant": "Weakening"
   },
   {
@@ -287,14 +288,14 @@
     "PFE"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.29,
-   "ret_1w": -3.2,
-   "ret_1m": -6.32,
-   "ret_3m": 3.21,
-   "rel_1m_spy": 0.86,
-   "breadth": 16.7,
-   "breadth_3d_ago": 66.7,
-   "dollar_vol_ratio": 0.87,
+   "ret_1d": -1.89,
+   "ret_1w": -5.31,
+   "ret_1m": -8.72,
+   "ret_3m": 1.14,
+   "rel_1m_spy": -0.91,
+   "breadth": 0.0,
+   "breadth_3d_ago": 16.7,
+   "dollar_vol_ratio": 0.79,
    "quadrant": "Weakening"
   },
   {
@@ -320,14 +321,14 @@
     "LHX"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.54,
-   "ret_1w": -1.72,
-   "ret_1m": 1.03,
-   "ret_3m": 8.6,
-   "rel_1m_spy": 8.21,
+   "ret_1d": -0.79,
+   "ret_1w": -1.06,
+   "ret_1m": 1.72,
+   "ret_3m": 6.86,
+   "rel_1m_spy": 9.53,
    "breadth": 100.0,
-   "breadth_3d_ago": 80.0,
-   "dollar_vol_ratio": 0.88,
+   "breadth_3d_ago": 100.0,
+   "dollar_vol_ratio": 0.83,
    "quadrant": "Weakening"
   },
   {
@@ -352,14 +353,14 @@
     "EOG"
    ],
    "insufficient_data": false,
-   "ret_1d": -5.3,
-   "ret_1w": -6.92,
-   "ret_1m": -8.5,
-   "ret_3m": -8.28,
-   "rel_1m_spy": -1.32,
+   "ret_1d": -1.11,
+   "ret_1w": -9.36,
+   "ret_1m": -13.28,
+   "ret_3m": -9.28,
+   "rel_1m_spy": -5.47,
    "breadth": 0.0,
-   "breadth_3d_ago": 40.0,
-   "dollar_vol_ratio": 0.92,
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.89,
    "quadrant": "Lagging"
   },
   {
@@ -385,14 +386,14 @@
     "WFC"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.29,
-   "ret_1w": -4.37,
-   "ret_1m": -12.63,
-   "ret_3m": -18.41,
-   "rel_1m_spy": -5.45,
+   "ret_1d": -1.09,
+   "ret_1w": -6.13,
+   "ret_1m": -15.44,
+   "ret_3m": -18.95,
+   "rel_1m_spy": -7.63,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 1.04,
+   "dollar_vol_ratio": 0.96,
    "quadrant": "Lagging"
   },
   {
@@ -414,14 +415,14 @@
     "WMT"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.7,
-   "ret_1w": -2.57,
-   "ret_1m": -1.5,
-   "ret_3m": 11.04,
-   "rel_1m_spy": 5.68,
-   "breadth": 20.0,
-   "breadth_3d_ago": 60.0,
-   "dollar_vol_ratio": 0.83,
+   "ret_1d": -0.68,
+   "ret_1w": -3.29,
+   "ret_1m": -3.78,
+   "ret_3m": 11.57,
+   "rel_1m_spy": 4.03,
+   "breadth": 0.0,
+   "breadth_3d_ago": 20.0,
+   "dollar_vol_ratio": 0.78,
    "quadrant": "Weakening"
   },
   {
@@ -445,15 +446,15 @@
     "CEG"
    ],
    "insufficient_data": false,
-   "ret_1d": -2.6,
-   "ret_1w": -5.67,
-   "ret_1m": -5.68,
-   "ret_3m": -1.24,
-   "rel_1m_spy": 1.5,
-   "breadth": 0.0,
-   "breadth_3d_ago": 80.0,
-   "dollar_vol_ratio": 0.98,
-   "quadrant": "Weakening"
+   "ret_1d": 0.6,
+   "ret_1w": -2.95,
+   "ret_1m": -4.57,
+   "ret_3m": 1.27,
+   "rel_1m_spy": 3.24,
+   "breadth": 20.0,
+   "breadth_3d_ago": 20.0,
+   "dollar_vol_ratio": 0.96,
+   "quadrant": "Leading"
   },
   {
    "name": "Materials",
@@ -474,15 +475,15 @@
     "APD"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.29,
-   "ret_1w": -6.16,
-   "ret_1m": -7.01,
-   "ret_3m": -3.94,
-   "rel_1m_spy": 0.17,
+   "ret_1d": -0.9,
+   "ret_1w": -6.59,
+   "ret_1m": -7.94,
+   "ret_3m": -7.45,
+   "rel_1m_spy": -0.13,
    "breadth": 0.0,
-   "breadth_3d_ago": 40.0,
-   "dollar_vol_ratio": 0.79,
-   "quadrant": "Weakening"
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.74,
+   "quadrant": "Lagging"
   },
   {
    "name": "Copper",
@@ -503,15 +504,15 @@
     "HBM"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.49,
-   "ret_1w": -5.24,
-   "ret_1m": -15.97,
-   "ret_3m": -23.75,
-   "rel_1m_spy": -8.79,
+   "ret_1d": -0.21,
+   "ret_1w": -8.47,
+   "ret_1m": -16.84,
+   "ret_3m": -26.98,
+   "rel_1m_spy": -9.03,
    "breadth": 0.0,
-   "breadth_3d_ago": 50.0,
-   "dollar_vol_ratio": 0.76,
-   "quadrant": "Improving"
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.68,
+   "quadrant": "Lagging"
   },
   {
    "name": "AI Infra & Data Center",
@@ -537,15 +538,15 @@
     "CIEN"
    ],
    "insufficient_data": false,
-   "ret_1d": -1.19,
-   "ret_1w": -10.99,
-   "ret_1m": -16.24,
-   "ret_3m": -28.56,
-   "rel_1m_spy": -9.06,
+   "ret_1d": 2.04,
+   "ret_1w": -4.57,
+   "ret_1m": -9.94,
+   "ret_3m": -29.84,
+   "rel_1m_spy": -2.13,
    "breadth": 16.7,
-   "breadth_3d_ago": 33.3,
-   "dollar_vol_ratio": 0.9,
-   "quadrant": "Lagging"
+   "breadth_3d_ago": 16.7,
+   "dollar_vol_ratio": 0.8,
+   "quadrant": "Improving"
   },
   {
    "name": "Quantum",
@@ -564,15 +565,15 @@
     "QBTS"
    ],
    "insufficient_data": false,
-   "ret_1d": -4.32,
-   "ret_1w": -6.25,
-   "ret_1m": -13.55,
-   "ret_3m": -34.83,
-   "rel_1m_spy": -6.37,
+   "ret_1d": 5.15,
+   "ret_1w": -4.74,
+   "ret_1m": 2.57,
+   "ret_3m": -30.97,
+   "rel_1m_spy": 10.38,
    "breadth": 100.0,
    "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 1.13,
-   "quadrant": "Lagging"
+   "dollar_vol_ratio": 0.79,
+   "quadrant": "Improving"
   },
   {
    "name": "Nuclear & Uranium",
@@ -597,15 +598,15 @@
     "BWXT"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.46,
-   "ret_1w": -6.98,
-   "ret_1m": -18.45,
-   "ret_3m": -36.41,
-   "rel_1m_spy": -11.27,
-   "breadth": 20.0,
+   "ret_1d": 0.46,
+   "ret_1w": -3.51,
+   "ret_1m": -13.32,
+   "ret_3m": -34.31,
+   "rel_1m_spy": -5.51,
+   "breadth": 40.0,
    "breadth_3d_ago": 20.0,
-   "dollar_vol_ratio": 0.93,
-   "quadrant": "Lagging"
+   "dollar_vol_ratio": 0.77,
+   "quadrant": "Improving"
   },
   {
    "name": "Gold Miners",
@@ -627,15 +628,15 @@
     "WPM"
    ],
    "insufficient_data": false,
-   "ret_1d": 1.03,
-   "ret_1w": -4.18,
-   "ret_1m": -1.7,
-   "ret_3m": -11.75,
-   "rel_1m_spy": 5.48,
-   "breadth": 100.0,
+   "ret_1d": 0.03,
+   "ret_1w": -6.68,
+   "ret_1m": -2.36,
+   "ret_3m": -14.94,
+   "rel_1m_spy": 5.45,
+   "breadth": 25.0,
    "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 0.85,
-   "quadrant": "Leading"
+   "dollar_vol_ratio": 0.78,
+   "quadrant": "Weakening"
   },
   {
    "name": "Solar",
@@ -657,14 +658,14 @@
     "RUN"
    ],
    "insufficient_data": false,
-   "ret_1d": 2.09,
-   "ret_1w": -4.4,
-   "ret_1m": -25.98,
-   "ret_3m": -26.16,
-   "rel_1m_spy": -18.8,
-   "breadth": 0.0,
+   "ret_1d": 0.18,
+   "ret_1w": 0.16,
+   "ret_1m": -20.95,
+   "ret_3m": -22.27,
+   "rel_1m_spy": -13.14,
+   "breadth": 25.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.77,
+   "dollar_vol_ratio": 0.67,
    "quadrant": "Improving"
   },
   {
@@ -690,14 +691,14 @@
     "RIOT"
    ],
    "insufficient_data": false,
-   "ret_1d": -6.19,
-   "ret_1w": -7.5,
-   "ret_1m": -21.94,
-   "ret_3m": -38.34,
-   "rel_1m_spy": -14.76,
+   "ret_1d": -0.38,
+   "ret_1w": -5.78,
+   "ret_1m": -18.9,
+   "ret_3m": -35.9,
+   "rel_1m_spy": -11.09,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.94,
+   "dollar_vol_ratio": 0.77,
    "quadrant": "Improving"
   },
   {
@@ -722,13 +723,13 @@
     "LUNR"
    ],
    "insufficient_data": false,
-   "ret_1d": -2.83,
-   "ret_1w": -0.96,
-   "ret_1m": -17.39,
-   "ret_3m": -30.28,
-   "rel_1m_spy": -10.21,
+   "ret_1d": 2.8,
+   "ret_1w": 1.47,
+   "ret_1m": -13.19,
+   "ret_3m": -29.79,
+   "rel_1m_spy": -5.38,
    "breadth": 60.0,
-   "breadth_3d_ago": 40.0,
+   "breadth_3d_ago": 60.0,
    "dollar_vol_ratio": 0.98,
    "quadrant": "Improving"
   },
@@ -754,15 +755,15 @@
     "BEKE"
    ],
    "insufficient_data": false,
-   "ret_1d": 3.63,
-   "ret_1w": 5.67,
-   "ret_1m": -2.77,
-   "ret_3m": -5.26,
-   "rel_1m_spy": 4.41,
-   "breadth": 80.0,
-   "breadth_3d_ago": 40.0,
-   "dollar_vol_ratio": 0.78,
-   "quadrant": "Leading"
+   "ret_1d": 0.19,
+   "ret_1w": -0.35,
+   "ret_1m": -3.86,
+   "ret_3m": -5.72,
+   "rel_1m_spy": 3.95,
+   "breadth": 60.0,
+   "breadth_3d_ago": 60.0,
+   "dollar_vol_ratio": 0.76,
+   "quadrant": "Weakening"
   },
   {
    "name": "Homebuilders",
@@ -786,15 +787,15 @@
     "NVR"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.11,
-   "ret_1w": -4.61,
-   "ret_1m": -7.09,
-   "ret_3m": -1.13,
-   "rel_1m_spy": 0.09,
+   "ret_1d": -1.86,
+   "ret_1w": -5.35,
+   "ret_1m": -10.21,
+   "ret_3m": -4.9,
+   "rel_1m_spy": -2.4,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 1.11,
-   "quadrant": "Weakening"
+   "dollar_vol_ratio": 0.96,
+   "quadrant": "Lagging"
   },
   {
    "name": "Travel & Airlines",
@@ -820,15 +821,15 @@
     "RCL"
    ],
    "insufficient_data": false,
-   "ret_1d": 3.73,
-   "ret_1w": 2.51,
-   "ret_1m": -2.02,
-   "ret_3m": 11.17,
-   "rel_1m_spy": 5.16,
-   "breadth": 83.3,
+   "ret_1d": -1.04,
+   "ret_1w": -1.23,
+   "ret_1m": -3.68,
+   "ret_3m": 8.61,
+   "rel_1m_spy": 4.13,
+   "breadth": 33.3,
    "breadth_3d_ago": 50.0,
-   "dollar_vol_ratio": 1.13,
-   "quadrant": "Leading"
+   "dollar_vol_ratio": 1.1,
+   "quadrant": "Weakening"
   },
   {
    "name": "Fintech & Payments",
@@ -852,15 +853,15 @@
     "COF"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.0,
-   "ret_1w": -2.12,
-   "ret_1m": -4.62,
-   "ret_3m": 1.68,
-   "rel_1m_spy": 2.56,
-   "breadth": 40.0,
+   "ret_1d": -1.62,
+   "ret_1w": -4.9,
+   "ret_1m": -6.51,
+   "ret_3m": 1.51,
+   "rel_1m_spy": 1.3,
+   "breadth": 0.0,
    "breadth_3d_ago": 40.0,
-   "dollar_vol_ratio": 0.9,
-   "quadrant": "Leading"
+   "dollar_vol_ratio": 0.86,
+   "quadrant": "Weakening"
   },
   {
    "name": "Health Care (XLV)",
@@ -873,14 +874,14 @@
     "XLV"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.1,
-   "ret_1w": -3.19,
-   "ret_1m": -5.02,
-   "ret_3m": 7.39,
-   "rel_1m_spy": 2.16,
+   "ret_1d": -1.15,
+   "ret_1w": -4.73,
+   "ret_1m": -6.62,
+   "ret_3m": 5.52,
+   "rel_1m_spy": 1.19,
    "breadth": 0.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 0.84,
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.77,
    "quadrant": "Weakening"
   },
   {
@@ -894,14 +895,14 @@
     "XLF"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.66,
-   "ret_1w": -3.79,
-   "ret_1m": -7.37,
-   "ret_3m": -4.43,
-   "rel_1m_spy": -0.19,
+   "ret_1d": -1.23,
+   "ret_1w": -5.98,
+   "ret_1m": -9.68,
+   "ret_3m": -4.9,
+   "rel_1m_spy": -1.87,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.95,
+   "dollar_vol_ratio": 0.98,
    "quadrant": "Weakening"
   },
   {
@@ -915,14 +916,14 @@
     "XLI"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.66,
-   "ret_1w": -4.17,
-   "ret_1m": -4.35,
-   "ret_3m": -3.51,
-   "rel_1m_spy": 2.83,
+   "ret_1d": -0.46,
+   "ret_1w": -3.22,
+   "ret_1m": -4.37,
+   "ret_3m": -4.08,
+   "rel_1m_spy": 3.44,
    "breadth": 0.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 1.03,
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.95,
    "quadrant": "Weakening"
   },
   {
@@ -936,15 +937,15 @@
     "XLU"
    ],
    "insufficient_data": false,
-   "ret_1d": -2.5,
-   "ret_1w": -5.85,
-   "ret_1m": -4.59,
-   "ret_3m": 0.71,
-   "rel_1m_spy": 2.59,
+   "ret_1d": 0.13,
+   "ret_1w": -3.47,
+   "ret_1m": -4.17,
+   "ret_3m": 2.89,
+   "rel_1m_spy": 3.64,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 1.03,
-   "quadrant": "Weakening"
+   "dollar_vol_ratio": 0.96,
+   "quadrant": "Leading"
   },
   {
    "name": "Staples (XLP)",
@@ -957,14 +958,14 @@
     "XLP"
    ],
    "insufficient_data": false,
-   "ret_1d": -0.7,
-   "ret_1w": -3.61,
-   "ret_1m": -2.37,
-   "ret_3m": 6.45,
-   "rel_1m_spy": 4.81,
+   "ret_1d": -0.49,
+   "ret_1w": -3.66,
+   "ret_1m": -4.05,
+   "ret_3m": 7.04,
+   "rel_1m_spy": 3.76,
    "breadth": 0.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 0.77,
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.75,
    "quadrant": "Weakening"
   },
   {
@@ -978,14 +979,14 @@
     "XLRE"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.46,
-   "ret_1w": -1.78,
-   "ret_1m": -2.29,
-   "ret_3m": 1.89,
-   "rel_1m_spy": 4.89,
-   "breadth": 0.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 1.03,
+   "ret_1d": 0.45,
+   "ret_1w": -0.76,
+   "ret_1m": -1.43,
+   "ret_3m": 3.02,
+   "rel_1m_spy": 6.38,
+   "breadth": 100.0,
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 0.93,
    "quadrant": "Weakening"
   },
   {
@@ -999,14 +1000,14 @@
     "XLB"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.22,
-   "ret_1w": -5.19,
-   "ret_1m": -5.96,
-   "ret_3m": -0.79,
-   "rel_1m_spy": 1.22,
+   "ret_1d": -0.95,
+   "ret_1w": -4.88,
+   "ret_1m": -6.88,
+   "ret_3m": -2.98,
+   "rel_1m_spy": 0.93,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 1.15,
+   "dollar_vol_ratio": 0.97,
    "quadrant": "Weakening"
   },
   {
@@ -1020,14 +1021,14 @@
     "XLY"
    ],
    "insufficient_data": false,
-   "ret_1d": 0.8,
-   "ret_1w": -3.9,
-   "ret_1m": -4.73,
-   "ret_3m": 2.37,
-   "rel_1m_spy": 2.45,
+   "ret_1d": -0.36,
+   "ret_1w": -1.86,
+   "ret_1m": -4.14,
+   "ret_3m": 4.61,
+   "rel_1m_spy": 3.67,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.96,
+   "dollar_vol_ratio": 0.78,
    "quadrant": "Weakening"
   },
   {
@@ -1041,15 +1042,15 @@
     "XLC"
    ],
    "insufficient_data": false,
-   "ret_1d": 1.32,
-   "ret_1w": 2.73,
-   "ret_1m": 2.19,
-   "ret_3m": -3.24,
-   "rel_1m_spy": 9.37,
+   "ret_1d": 0.15,
+   "ret_1w": -2.47,
+   "ret_1m": 0.29,
+   "ret_3m": -3.21,
+   "rel_1m_spy": 8.1,
    "breadth": 100.0,
    "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 1.18,
-   "quadrant": "Leading"
+   "dollar_vol_ratio": 0.97,
+   "quadrant": "Weakening"
   },
   {
    "name": "Energy (XLE)",
@@ -1062,15 +1063,15 @@
     "XLE"
    ],
    "insufficient_data": false,
-   "ret_1d": -4.81,
-   "ret_1w": -6.5,
-   "ret_1m": -7.18,
-   "ret_3m": -8.31,
-   "rel_1m_spy": 0.0,
+   "ret_1d": -1.2,
+   "ret_1w": -8.11,
+   "ret_1m": -11.36,
+   "ret_3m": -9.54,
+   "rel_1m_spy": -3.55,
    "breadth": 0.0,
-   "breadth_3d_ago": 100.0,
-   "dollar_vol_ratio": 1.05,
-   "quadrant": "Lagging"
+   "breadth_3d_ago": 0.0,
+   "dollar_vol_ratio": 1.07,
+   "quadrant": "Improving"
   },
   {
    "name": "Tech (XLK)",
@@ -1083,159 +1084,155 @@
     "XLK"
    ],
    "insufficient_data": false,
-   "ret_1d": 1.21,
-   "ret_1w": -2.95,
-   "ret_1m": -10.49,
-   "ret_3m": -15.21,
-   "rel_1m_spy": -3.31,
+   "ret_1d": 0.44,
+   "ret_1w": -3.57,
+   "ret_1m": -9.64,
+   "ret_3m": -16.25,
+   "rel_1m_spy": -1.83,
    "breadth": 0.0,
    "breadth_3d_ago": 0.0,
-   "dollar_vol_ratio": 0.81,
+   "dollar_vol_ratio": 0.75,
    "quadrant": "Improving"
   }
  ],
  "rrg": {
   "Semiconductors": [
    [
-    99.35,
-    99.93
-   ],
-   [
-    98.42,
-    98.77
+    98.45,
+    98.79
    ],
    [
     97.85,
-    99.28
+    99.23
    ],
    [
-    98.62,
-    101.08
+    98.63,
+    101.1
    ],
    [
-    98.25,
-    99.6
+    98.24,
+    99.57
    ],
    [
-    98.7,
-    100.61
+    98.69,
+    100.62
    ],
    [
     98.93,
-    100.3
+    100.31
    ],
    [
     99.01,
     100.13
+   ],
+   [
+    99.11,
+    100.21
    ]
   ],
   "Semi Equip & Memory": [
-   [
-    97.75,
-    101.01
-   ],
    [
     98.44,
     101.08
    ],
    [
     97.6,
-    99.1
+    99.11
    ],
    [
-    98.47,
-    101.14
+    98.48,
+    101.13
    ],
    [
     98.27,
-    99.88
+    99.87
    ],
    [
     98.67,
-    100.58
+    100.57
    ],
    [
-    99.13,
+    99.12,
     100.56
    ],
    [
-    99.31,
+    99.3,
     100.23
+   ],
+   [
+    99.58,
+    100.31
    ]
   ],
   "Software": [
    [
-    101.15,
-    100.41
-   ],
-   [
-    100.09,
-    98.17
+    100.1,
+    98.2
    ],
    [
     99.28,
-    98.72
+    98.69
    ],
    [
-    98.97,
-    99.65
+    98.98,
+    99.66
    ],
    [
     97.78,
-    98.38
-   ],
-   [
-    98.52,
-    101.44
-   ],
-   [
-    97.93,
-    99.46
+    98.37
    ],
    [
     98.54,
-    101.32
+    101.45
+   ],
+   [
+    97.95,
+    99.47
+   ],
+   [
+    98.57,
+    101.33
+   ],
+   [
+    99.01,
+    100.92
    ]
   ],
   "Mag 7": [
    [
-    100.42,
-    98.98
+    99.11,
+    97.91
    ],
    [
-    99.51,
-    98.08
+    99.65,
+    100.91
    ],
    [
-    99.38,
-    99.66
+    99.24,
+    99.3
    ],
    [
-    98.99,
-    99.26
+    98.43,
+    98.75
    ],
    [
-    98.28,
-    98.8
+    99.28,
+    101.32
    ],
    [
-    99.18,
-    101.52
+    98.64,
+    99.16
    ],
    [
-    98.63,
-    99.23
+    98.46,
+    99.94
    ],
    [
-    98.42,
-    99.88
+    98.9,
+    101.08
    ]
   ],
   "Cybersecurity": [
-   [
-    101.43,
-    101.24
-   ],
    [
     100.48,
     98.97
@@ -1253,8 +1250,8 @@
     101.16
    ],
    [
-    100.38,
-    100.0
+    100.37,
+    99.99
    ],
    [
     102.21,
@@ -1262,51 +1259,51 @@
    ],
    [
     101.22,
-    99.07
+    99.08
+   ],
+   [
+    101.25,
+    99.98
    ]
   ],
   "Genomics": [
    [
-    100.39,
-    100.43
+    100.95,
+    100.56
    ],
    [
-    100.96,
-    100.59
-   ],
-   [
-    99.77,
+    99.75,
     98.71
    ],
    [
-    98.49,
-    98.82
+    98.51,
+    98.85
    ],
    [
-    98.39,
-    100.04
+    98.43,
+    100.06
    ],
    [
-    98.69,
-    100.63
+    98.72,
+    100.62
    ],
    [
-    99.23,
+    99.25,
     100.8
    ],
    [
     98.87,
-    99.73
+    99.72
+   ],
+   [
+    99.03,
+    100.27
    ]
   ],
   "Biotech Large": [
    [
-    101.94,
-    100.77
-   ],
-   [
     102.65,
-    100.82
+    100.85
    ],
    [
     102.11,
@@ -1314,64 +1311,64 @@
    ],
    [
     101.62,
-    99.29
+    99.28
    ],
    [
     101.99,
-    100.45
+    100.46
    ],
    [
     101.71,
     99.65
    ],
    [
-    101.83,
-    100.15
+    101.82,
+    100.14
    ],
    [
-    101.63,
+    101.62,
     99.71
+   ],
+   [
+    101.35,
+    99.42
    ]
   ],
   "Pharma & Managed Care": [
    [
-    102.09,
-    100.14
+    102.45,
+    100.35
    ],
    [
-    102.46,
-    100.34
-   ],
-   [
-    101.99,
+    102.0,
     99.36
    ],
    [
-    101.66,
-    99.48
+    101.65,
+    99.47
    ],
    [
-    101.55,
-    99.76
-   ],
-   [
-    101.0,
-    99.35
-   ],
-   [
-    101.03,
-    100.01
-   ],
-   [
-    100.88,
+    101.58,
     99.79
+   ],
+   [
+    101.02,
+    99.33
+   ],
+   [
+    101.04,
+    99.99
+   ],
+   [
+    100.89,
+    99.8
+   ],
+   [
+    100.62,
+    99.56
    ]
   ],
   "Defense": [
-   [
-    100.13,
-    100.47
-   ],
    [
     101.12,
     101.35
@@ -1382,7 +1379,7 @@
    ],
    [
     100.85,
-    100.5
+    100.51
    ],
    [
     101.53,
@@ -1399,13 +1396,13 @@
    [
     101.6,
     99.28
+   ],
+   [
+    101.43,
+    99.26
    ]
   ],
   "Energy": [
-   [
-    102.26,
-    100.23
-   ],
    [
     102.06,
     99.63
@@ -1420,7 +1417,7 @@
    ],
    [
     101.05,
-    100.41
+    100.4
    ],
    [
     100.32,
@@ -1433,13 +1430,13 @@
    [
     99.47,
     99.09
+   ],
+   [
+    99.26,
+    99.93
    ]
   ],
   "Banks & Brokers": [
-   [
-    98.54,
-    100.39
-   ],
    [
     99.0,
     100.71
@@ -1467,13 +1464,13 @@
    [
     98.88,
     99.92
+   ],
+   [
+    98.29,
+    99.51
    ]
   ],
   "Staples": [
-   [
-    102.18,
-    99.72
-   ],
    [
     102.15,
     99.73
@@ -1483,7 +1480,7 @@
     100.09
    ],
    [
-    101.97,
+    101.96,
     99.2
    ],
    [
@@ -1492,131 +1489,131 @@
    ],
    [
     101.55,
-    99.0
+    98.99
    ],
    [
     101.18,
-    99.42
+    99.41
    ],
    [
     101.07,
     99.71
+   ],
+   [
+    100.99,
+    99.76
    ]
   ],
   "Utilities & Power": [
    [
-    100.07,
-    100.01
-   ],
-   [
-    100.93,
-    101.04
-   ],
-   [
-    101.45,
-    100.52
-   ],
-   [
-    101.35,
-    99.33
-   ],
-   [
-    102.06,
-    100.89
-   ],
-   [
-    101.09,
-    98.0
+    100.91,
+    101.03
    ],
    [
     101.39,
-    100.15
+    100.46
    ],
    [
-    100.72,
-    98.71
+    101.35,
+    99.44
+   ],
+   [
+    102.04,
+    100.85
+   ],
+   [
+    101.06,
+    98.01
+   ],
+   [
+    101.38,
+    100.19
+   ],
+   [
+    100.7,
+    98.72
+   ],
+   [
+    101.19,
+    100.56
    ]
   ],
   "Materials": [
    [
-    100.4,
-    99.7
+    101.15,
+    100.97
    ],
    [
-    101.17,
-    100.99
+    100.29,
+    98.92
    ],
    [
-    100.3,
-    98.91
+    100.1,
+    99.88
    ],
    [
-    100.11,
-    99.89
+    100.09,
+    100.03
    ],
    [
-    100.12,
-    100.06
-   ],
-   [
-    101.09,
-    101.4
+    101.07,
+    101.42
    ],
    [
     102.2,
-    101.36
+    101.38
    ],
    [
-    100.73,
-    98.2
+    100.71,
+    98.19
+   ],
+   [
+    99.9,
+    99.01
    ]
   ],
   "Copper": [
    [
-    98.37,
-    98.6
-   ],
-   [
     98.32,
-    100.04
+    100.03
    ],
    [
     98.36,
     100.14
    ],
    [
-    98.38,
-    100.28
+    98.37,
+    100.27
    ],
    [
-    97.71,
-    99.31
+    97.7,
+    99.32
    ],
    [
-    98.43,
+    98.42,
     101.96
    ],
    [
-    98.99,
+    98.98,
     101.37
    ],
    [
-    98.96,
+    98.95,
     100.2
+   ],
+   [
+    98.81,
+    99.95
    ]
   ],
   "AI Infra & Data Center": [
    [
-    98.07,
-    100.07
-   ],
-   [
     98.49,
-    100.35
+    100.36
    ],
    [
     97.61,
-    99.37
+    99.36
    ],
    [
     98.43,
@@ -1624,11 +1621,11 @@
    ],
    [
     98.22,
-    99.96
+    99.95
    ],
    [
     98.66,
-    100.39
+    100.38
    ],
    [
     99.26,
@@ -1636,17 +1633,17 @@
    ],
    [
     98.94,
-    99.77
+    99.76
+   ],
+   [
+    99.26,
+    100.34
    ]
   ],
   "Quantum": [
    [
-    98.17,
-    100.8
-   ],
-   [
-    98.29,
-    100.27
+    98.28,
+    100.26
    ],
    [
     98.82,
@@ -1654,71 +1651,71 @@
    ],
    [
     98.4,
-    99.26
+    99.27
    ],
    [
     98.03,
-    99.46
+    99.45
    ],
    [
     98.57,
     101.21
    ],
    [
-    99.45,
+    99.44,
     101.55
    ],
    [
-    99.42,
+    99.41,
     99.89
+   ],
+   [
+    99.69,
+    100.42
    ]
   ],
   "Nuclear & Uranium": [
    [
-    98.02,
-    100.32
-   ],
-   [
     98.4,
-    101.14
+    101.13
    ],
    [
-    98.49,
-    100.3
+    98.5,
+    100.33
    ],
    [
-    98.58,
+    98.59,
     100.47
    ],
    [
     98.38,
-    99.51
+    99.52
    ],
    [
     98.65,
-    101.0
+    100.97
    ],
    [
-    98.98,
-    101.02
+    98.97,
+    100.98
    ],
    [
-    98.88,
-    99.75
+    98.86,
+    99.73
+   ],
+   [
+    99.12,
+    100.82
    ]
   ],
   "Gold Miners": [
-   [
-    99.02,
-    98.77
-   ],
    [
     98.67,
     99.55
    ],
    [
-    100.03,
-    101.59
+    100.04,
+    101.6
    ],
    [
     98.97,
@@ -1726,63 +1723,63 @@
    ],
    [
     98.7,
-    99.88
+    99.86
    ],
    [
     99.79,
-    101.91
+    101.9
    ],
    [
-    100.63,
+    100.62,
     101.3
    ],
    [
     100.56,
     100.0
+   ],
+   [
+    100.25,
+    99.68
    ]
   ],
   "Solar": [
    [
-    98.86,
-    100.88
+    98.71,
+    99.27
    ],
    [
-    98.73,
-    99.32
+    101.02,
+    103.27
    ],
    [
-    101.08,
-    103.28
+    99.68,
+    98.16
    ],
    [
-    99.73,
-    98.17
-   ],
-   [
-    97.96,
+    97.92,
     98.11
    ],
    [
-    98.53,
-    100.64
+    98.51,
+    100.66
    ],
    [
-    98.78,
-    100.26
+    98.76,
+    100.27
    ],
    [
-    98.84,
+    98.82,
     100.06
+   ],
+   [
+    99.16,
+    100.35
    ]
   ],
   "Crypto-linked": [
    [
-    98.18,
-    100.04
-   ],
-   [
     98.27,
-    100.23
+    100.22
    ],
    [
     99.0,
@@ -1790,45 +1787,45 @@
    ],
    [
     98.99,
-    99.94
+    99.93
    ],
    [
     98.7,
-    99.57
+    99.56
    ],
    [
-    98.98,
+    98.97,
     100.47
    ],
    [
-    99.07,
+    99.06,
     100.15
    ],
    [
     99.01,
     100.07
+   ],
+   [
+    99.1,
+    100.29
    ]
   ],
   "Space & Drones": [
    [
-    98.26,
-    100.95
-   ],
-   [
     98.67,
-    100.93
+    100.92
    ],
    [
     98.59,
-    99.82
+    99.84
    ],
    [
-    99.11,
-    101.29
+    99.12,
+    101.32
    ],
    [
-    98.25,
-    98.36
+    98.26,
+    98.34
    ],
    [
     98.69,
@@ -1839,15 +1836,15 @@
     100.88
    ],
    [
-    99.35,
-    100.41
+    99.33,
+    100.37
+   ],
+   [
+    99.6,
+    100.45
    ]
   ],
   "China Tech ADR": [
-   [
-    98.66,
-    99.05
-   ],
    [
     98.96,
     100.71
@@ -1861,37 +1858,37 @@
     98.12
    ],
    [
-    99.45,
-    100.22
+    99.44,
+    100.21
    ],
    [
     99.71,
-    100.31
+    100.32
    ],
    [
-    98.9,
+    98.89,
     99.01
    ],
    [
-    101.34,
-    102.25
+    101.33,
+    102.24
+   ],
+   [
+    100.83,
+    99.33
    ]
   ],
   "Homebuilders": [
    [
-    100.11,
-    102.17
-   ],
-   [
-    100.76,
-    101.04
+    100.75,
+    101.05
    ],
    [
     102.05,
     101.76
    ],
    [
-    100.6,
+    100.61,
     98.05
    ],
    [
@@ -1909,23 +1906,23 @@
    [
     100.42,
     99.48
+   ],
+   [
+    99.78,
+    99.1
    ]
   ],
   "Travel & Airlines": [
    [
-    99.35,
-    100.53
-   ],
-   [
-    100.0,
+    100.01,
     101.39
    ],
    [
     102.12,
-    102.7
+    102.69
    ],
    [
-    101.41,
+    101.42,
     99.07
    ],
    [
@@ -1942,29 +1939,29 @@
    ],
    [
     101.79,
-    100.44
+    100.43
+   ],
+   [
+    101.15,
+    98.75
    ]
   ],
   "Fintech & Payments": [
    [
-    101.09,
-    100.57
-   ],
-   [
-    101.55,
+    101.54,
     100.64
    ],
    [
-    102.22,
-    100.88
+    102.21,
+    100.89
    ],
    [
     101.29,
     98.73
    ],
    [
-    101.5,
-    100.24
+    101.49,
+    100.25
    ],
    [
     101.45,
@@ -1972,18 +1969,18 @@
    ],
    [
     101.01,
-    99.38
+    99.37
    ],
    [
     101.05,
     100.0
+   ],
+   [
+    100.76,
+    99.53
    ]
   ],
   "Health Care (XLV)": [
-   [
-    102.28,
-    99.84
-   ],
    [
     102.42,
     100.08
@@ -2011,13 +2008,13 @@
    [
     101.04,
     99.78
+   ],
+   [
+    100.86,
+    99.69
    ]
   ],
   "Financials (XLF)": [
-   [
-    99.91,
-    100.79
-   ],
    [
     100.55,
     100.97
@@ -2045,13 +2042,13 @@
    [
     100.68,
     99.73
+   ],
+   [
+    100.4,
+    99.64
    ]
   ],
   "Industrials (XLI)": [
-   [
-    98.78,
-    99.98
-   ],
    [
     99.37,
     101.46
@@ -2079,13 +2076,13 @@
    [
     101.62,
     97.86
+   ],
+   [
+    101.44,
+    99.14
    ]
   ],
   "Utilities (XLU)": [
-   [
-    100.18,
-    100.41
-   ],
    [
     101.08,
     101.18
@@ -2113,13 +2110,13 @@
    [
     100.77,
     98.65
+   ],
+   [
+    101.03,
+    100.17
    ]
   ],
   "Staples (XLP)": [
-   [
-    101.76,
-    100.16
-   ],
    [
     101.97,
     100.09
@@ -2147,13 +2144,13 @@
    [
     101.03,
     99.5
+   ],
+   [
+    100.97,
+    99.71
    ]
   ],
   "Real Estate (XLRE)": [
-   [
-    99.73,
-    100.7
-   ],
    [
     100.38,
     101.13
@@ -2181,13 +2178,13 @@
    [
     101.39,
     99.7
+   ],
+   [
+    101.46,
+    99.75
    ]
   ],
   "Materials (XLB)": [
-   [
-    100.3,
-    100.35
-   ],
    [
     101.37,
     101.02
@@ -2215,13 +2212,13 @@
    [
     100.9,
     98.91
+   ],
+   [
+    100.56,
+    99.21
    ]
   ],
   "Cons Discret (XLY)": [
-   [
-    99.93,
-    100.48
-   ],
    [
     100.76,
     100.91
@@ -2249,13 +2246,13 @@
    [
     101.16,
     98.87
+   ],
+   [
+    101.19,
+    99.62
    ]
   ],
   "Comm Svcs (XLC)": [
-   [
-    97.4,
-    98.05
-   ],
    [
     97.09,
     99.81
@@ -2283,13 +2280,13 @@
    [
     102.31,
     100.74
+   ],
+   [
+    101.79,
+    99.54
    ]
   ],
   "Energy (XLE)": [
-   [
-    102.05,
-    99.71
-   ],
    [
     101.86,
     99.7
@@ -2317,13 +2314,13 @@
    [
     99.34,
     99.06
+   ],
+   [
+    99.23,
+    100.08
    ]
   ],
   "Tech (XLK)": [
-   [
-    99.43,
-    100.06
-   ],
    [
     98.94,
     99.47
@@ -2351,13 +2348,15 @@
    [
     98.99,
     100.29
+   ],
+   [
+    99.12,
+    100.26
    ]
   ]
  },
  "data_quality": {
-  "failed_tickers": [
-   "AMZN"
-  ],
+  "failed_tickers": [],
   "themes_flagged_insufficient": []
  }
 }
