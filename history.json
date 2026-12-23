@@ -9031,11 +9031,11 @@
   "themes": {
    "Semiconductors": {
     "breadth": 100.0,
-    "ret_1d": -0.12
+    "ret_1d": -0.13
    },
    "Semi Equip & Memory": {
     "breadth": 71.4,
-    "ret_1d": -1.19
+    "ret_1d": -1.2
    },
    "Software": {
     "breadth": 55.6,
@@ -9047,11 +9047,11 @@
    },
    "Cybersecurity": {
     "breadth": 100.0,
-    "ret_1d": 1.07
+    "ret_1d": 1.08
    },
    "Genomics": {
     "breadth": 50.0,
-    "ret_1d": 2.3
+    "ret_1d": 2.35
    },
    "Biotech Large": {
     "breadth": 40.0,
@@ -9079,7 +9079,7 @@
    },
    "Utilities & Power": {
     "breadth": 40.0,
-    "ret_1d": 1.57
+    "ret_1d": 1.56
    },
    "Materials": {
     "breadth": 40.0,
@@ -9087,7 +9087,7 @@
    },
    "Copper": {
     "breadth": 50.0,
-    "ret_1d": -1.05
+    "ret_1d": -1.06
    },
    "AI Infra & Data Center": {
     "breadth": 100.0,
@@ -9099,7 +9099,7 @@
    },
    "Nuclear & Uranium": {
     "breadth": 60.0,
-    "ret_1d": 0.21
+    "ret_1d": 0.22
    },
    "Gold Miners": {
     "breadth": 25.0,
@@ -9107,15 +9107,15 @@
    },
    "Solar": {
     "breadth": 100.0,
-    "ret_1d": 0.8
+    "ret_1d": 0.81
    },
    "Crypto-linked": {
     "breadth": 20.0,
-    "ret_1d": -2.42
+    "ret_1d": -2.41
    },
    "Space & Drones": {
     "breadth": 100.0,
-    "ret_1d": 5.04
+    "ret_1d": 5.0
    },
    "China Tech ADR": {
     "breadth": 40.0,
@@ -9127,7 +9127,7 @@
    },
    "Travel & Airlines": {
     "breadth": 33.3,
-    "ret_1d": -0.35
+    "ret_1d": -0.34
    },
    "Fintech & Payments": {
     "breadth": 20.0,
